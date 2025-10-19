@@ -1,0 +1,49 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "GameMateAPI", "GameMateAPI\GameMateAPI.csproj", "{F483E9E9-A15A-404A-8782-244020853904}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "GameMateAPI.Shared", "GameMateAPI.Shared\GameMateAPI.Shared.csproj", "{6771E638-8D24-4584-814D-BAD23B956BED}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "GameMateAPI.Application", "GameMateAPI.Application\GameMateAPI.Application.csproj", "{BBFEFF42-7736-4451-A671-C0558E7D2619}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "GameMateAPI.Domain", "GameMateAPI.Domain\GameMateAPI.Domain.csproj", "{BA42022A-3A7C-43F2-9860-8B1F2FA3812B}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "GameMateAPI.Infrastructure", "GameMateAPI.Infrastructure\GameMateAPI.Infrastructure.csproj", "{F1FEA899-C0E1-435F-A75B-A5FDEFCBC534}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F483E9E9-A15A-404A-8782-244020853904}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F483E9E9-A15A-404A-8782-244020853904}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F483E9E9-A15A-404A-8782-244020853904}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F483E9E9-A15A-404A-8782-244020853904}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6771E638-8D24-4584-814D-BAD23B956BED}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6771E638-8D24-4584-814D-BAD23B956BED}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6771E638-8D24-4584-814D-BAD23B956BED}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6771E638-8D24-4584-814D-BAD23B956BED}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BBFEFF42-7736-4451-A671-C0558E7D2619}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BBFEFF42-7736-4451-A671-C0558E7D2619}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BBFEFF42-7736-4451-A671-C0558E7D2619}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BBFEFF42-7736-4451-A671-C0558E7D2619}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BA42022A-3A7C-43F2-9860-8B1F2FA3812B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BA42022A-3A7C-43F2-9860-8B1F2FA3812B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BA42022A-3A7C-43F2-9860-8B1F2FA3812B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BA42022A-3A7C-43F2-9860-8B1F2FA3812B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F1FEA899-C0E1-435F-A75B-A5FDEFCBC534}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F1FEA899-C0E1-435F-A75B-A5FDEFCBC534}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F1FEA899-C0E1-435F-A75B-A5FDEFCBC534}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F1FEA899-C0E1-435F-A75B-A5FDEFCBC534}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {0D011AEA-2BE5-4837-9FB0-536B5E7139BD}
+	EndGlobalSection
+EndGlobal

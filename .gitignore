@@ -1,0 +1,19 @@
+﻿################################################################################
+# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
+################################################################################
+
+/.vs
+/GameMateAPI/bin/Debug/net8.0
+/GameMateAPI/obj
+
+# Ignore appsettings files which may contain sensitive information
+/GameMateAPI/appsettings.Development.json
+/GameMateAPI.Shared/bin/Debug/net8.0
+/GameMateAPI.Shared/obj
+/GameMateAPI.Infrastructure/obj
+/GameMateAPI.Infrastructure/bin/Debug/net8.0
+/GameMateAPI.Domain/obj
+/GameMateAPI.Domain/bin/Debug/net8.0
+/GameMateAPI.Application/bin/Debug/net8.0
+/GameMateAPI.Application/obj
+/obj
